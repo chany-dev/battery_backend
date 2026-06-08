@@ -12,8 +12,7 @@ app = FastAPI(
 )
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  #later change to specific origins
-    allow_credentials=True,
+    allow_origins=["https://chany-dev.github.io"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
